@@ -4,3 +4,5 @@ It will provide links to content we have. If you need content that doesn't exist
 
 Topics: 
 
+* [Automation](https://github.com/IBMRedbooks/ModernizationPacket/wiki/Automation)
+* [Open Source ](https://github.com/IBMRedbooks/ModernizationPacket/wiki/Open-Source)
