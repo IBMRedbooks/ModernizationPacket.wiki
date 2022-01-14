@@ -8,7 +8,7 @@ Each of the below tools has a separate folder in the repository.
 ### Articles: 
 * [Getting Started with Ansible for z/OS ](https://medium.com/theropod/getting-started-with-ansible-for-z-os-c98ba475300c) - How setup a local Ansible control node to manage to z/OS
 * [Ansible Meets IBM z/OS Container Extensions](https://medium.com/theropod/ansible-meets-ibm-z-os-container-extensions-69c95327352a) - How to run an Ansible control node in a zCX container
-* [zCX, Python, and ZOAU, oh my!](https://medium.com/theropod/zcx-python-and-zoau-oh-my-fa1ffabe2c2f) - writing a script that combines zCX, Python, and ZOAU 
+* [zCX, Python, and ZOAU, oh my!](https://medium.com/theropod/zcx-python-and-zoau-oh-my-fa1ffabe2c2f) - Writing a script that combines zCX, Python, and ZOAU 
 
 ## z/OSMF 
 ## Zowe
