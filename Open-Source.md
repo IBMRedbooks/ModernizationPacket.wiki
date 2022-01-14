@@ -1,5 +1,5 @@
 
-Getting an organization to do Open Source can be tricky, especially if they have never thought about it before. Here is some content focused on helping a business get started. 
+Getting an organization to do open source can be tricky, especially if they have never thought about it before. Here is some content focused on helping a business get started. 
 
 ### Articles
 * [Curated Software is Inevitable](https://medium.com/theropod/curated-software-is-inevitable-a896dc077eff) - Why curated registries are important to open source
