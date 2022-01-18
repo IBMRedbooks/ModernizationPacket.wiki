@@ -7,11 +7,9 @@ Getting an organization to do open source can be tricky, especially if they have
 * [Why Some Mainframers Often Fear Open Source](https://medium.com/theropod/why-mainframers-often-fear-open-source-dcfc8acc3d2f)- How to start the open source journey 
 
 ### Power-point Presentations:
-_(Open Source/Power-point presentations)_
 
 * Starting_open_source - presentation on why to start an open source initiative
 
 ### White Papers (and other documentation):
-_(Open Source/White Papers)_
 
-* Open source Checklist - Things to consider when determining to contribute code to open source
+* [Open source Checklist ](https://github.com/IBMRedbooks/ModernizationPacket/blob/main/Open%20Source/White%20Papers/Open%20Source%20Checklist.docx)- Things to consider when determining to contribute code to open source
