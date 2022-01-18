@@ -4,7 +4,7 @@ This session, **automation**, is focused on providing clarity on why automation 
 
 ## All things Automation
 
-* Benefits of Automation - Why use automation? here is a list of the top benefits automation can bring 
+* [Benefits of Automation](https://github.com/IBMRedbooks/ModernizationPacket/blob/main/Automation/Benefits%20of%20Automation.docx) - Why use automation? here is a list of the top benefits automation can bring 
 * [Ansible, z/OSMF, and ZOWE]( https://medium.com/theropod/ansible-z-osmf-and-zowe-390202212e9a) - If confused how Ansible, z/OSMF, and Zowe relate to one another, this is article will help 
 
 ## Ansible (including Python and Z Open Automation Utilities) 
