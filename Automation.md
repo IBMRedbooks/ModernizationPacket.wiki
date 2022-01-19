@@ -24,6 +24,9 @@ This session, **automation**, is focused on providing clarity on why automation 
 
 
 ## z/OSMF 
+
+### Documentation: 
+* [zOSMF Value Proposition](https://github.com/IBM/IBM-Z-zOS/blob/main/zOSMF/docs/zOSMF%20Value%20Proposition.pdf) - explains different use cases, and it's benefits to using zOSMF
 ## Zowe
 
 
